@@ -1797,7 +1797,7 @@ RestAssured.config = RestAssuredConfig.config().objectMapperConfig(new ObjectMap
 For an example see [here](https://github.com/rest-assured/rest-assured/blob/master/examples/rest-assured-itest-java/src/test/java/io/restassured/itest/java/CustomObjectMappingITest.java).
 
 # Parses #
-REST Assured providers with predefined parses,for e.g HTML,XML and JSON, capable of mapping the values to the desired varible. As well as, with the posibility of creating your own parsers if the task demands it. 
+REST Assured provides predefined parses, e.g HTML, XML and JSON, capable of mapping the values of these datatypes to the desired varible. As well as the posibility of creating your own parsers if the task demands it. 
 # Custom parsers #
 You can parse other kinds of content by registering a predefined parser for unsupported content-types by using:
 ```java
