@@ -66,7 +66,7 @@ REST Assured is a Java DSL for simplifying testing of REST based services built 
         1. [Using an Explicit Deserializer](#using-an-explicit-deserializer)
     1. [Configuration](#configuration)
     1. [Custom](#custom)
-1. Parsers
+1. [Parsers](#parses)
     1. [Custom](#custom-parsers)
     1. [Default](#default-parser)
 1. [Default Values](#default-values)
@@ -1796,8 +1796,10 @@ RestAssured.config = RestAssuredConfig.config().objectMapperConfig(new ObjectMap
 
 For an example see [here](https://github.com/rest-assured/rest-assured/blob/master/examples/rest-assured-itest-java/src/test/java/io/restassured/itest/java/CustomObjectMappingITest.java).
 
+# Parses #
+REST Assured providers with predefined parses,for e.g HTML,XML and JSON, capable of mapping the values to the desired varible. As well as, with the posibility of creating your own parsers if the task demands it. 
 # Custom parsers #
-REST Assured providers predefined parsers for e.g. HTML, XML and JSON. But you can parse other kinds of content by registering a predefined parser for unsupported content-types by using:
+You can parse other kinds of content by registering a predefined parser for unsupported content-types by using:
 ```java
 RestAssured.registerParser(<content-type>, <parser>);
 ```
